@@ -119,6 +119,7 @@ is intended to be executed locally on a Linux box to enumerate basic system info
  - [Arch-Audit](https://www.2daygeek.com/arch-audit-a-tool-to-check-vulnerable-packages-in-arch-linux/): A tool to check vulnerable packages in Arch Linux.
  - [cve-check-tool](https://github.com/clearlinux/cve-check-tool): Original Automated CVE Checking Tool.
  - [LPVS](https://github.com/lwindolf/lpvs): Linux Package Vulnerability Scanner for CentOS and Ubuntu.
+ - [CISA KEV and NVD CVE MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Zero-key MCP server for querying the CISA Known Exploited Vulnerabilities catalog and NVD CVE records.
 
 ### NFS
  - [Exploiting a Mis-Configured NFS Share](https://www.computersecuritystudent.com/SECURITY_TOOLS/METASPLOITABLE/EXPLOIT/lesson4/index.html)
