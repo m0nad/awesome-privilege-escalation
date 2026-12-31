@@ -266,6 +266,7 @@ is intended to be executed locally on a Linux box to enumerate basic system info
 
 #### Tools
  - [Pacu](https://github.com/RhinoSecurityLabs/pacu): The AWS exploitation framework, designed for testing the security of Amazon Web Services environments. By RhinoSecurityLabs.
+ - [pathbreak-audit](https://github.com/pathbreak-io/pathbreak-audit): Read-only CLI that lists the AWS IAM roles and users holding permissions, or combinations of permissions, that allow privilege escalation.
 
 ### GCP
  - [Tutorial on privilege escalation and post exploitation tactics in Google Cloud Platform environments](https://about.gitlab.com/blog/2020/02/12/plundering-gcp-escalating-privileges-in-google-cloud-platform/): Very deep-dive into manual post-exploitation tactics and techniques for GCP.
